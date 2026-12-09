@@ -2,7 +2,7 @@ import pybullet as p
 from .simCam import SimCam
 from .fusion import TSDFVolume
 from numpy import sin, cos, pi, array
-from skimage.measure import marching_cubes_lewiner
+from skimage.measure import marching_cubes
 from numpy import copy
 
 
